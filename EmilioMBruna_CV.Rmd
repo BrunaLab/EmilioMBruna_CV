@@ -411,8 +411,7 @@ UCSD Howard Hughes Summer Research Fellowship \hfill 1993
 
 1. Mundim, FM., EVieira-Neto, GF Schneider, H Alborn, EM Bruna. Simultaneous and sequential herbivory dynamics: exploring plant defenses strategies amidst drought challenges. \textit{In review}, \textit{\textbf{Frontiers in Plant Science}}. 
 
-1. Resende Rodrigues, D, YR Bovolenta, EM Bruna, JA Pimenta, E Bianchini. Coexistence of understory tree species via architecture differentiation in the Atlantic Forest of southern Brazil. \textit{In review}, \textit{\textbf{Tropical Ecology}}.
-
+1. Resende Rodrigues, D, YR Bovolenta, EM Bruna, JA Pimenta, E Bianchini. Coexistence of understory tree species via architecture differentiation in the Atlantic Forest of southern Brazil. \textit{Preprint: https://doi.org/10.21203/rs.3.rs-7934892/v1} 
 
 <!-- \end{enumerate}   -->
 
@@ -441,15 +440,16 @@ UCSD Howard Hughes Summer Research Fellowship \hfill 1993
 
 **_Note regarding coauthorship on publications by lab members:_** _I am not a coauthor on papers by lab members, including publications that result from side projects or thesis chapters, as I consider mentorship regarding study development and design, analyses, and manuscript preparation fundamental to my role as their advisor. A list of the publications by lab members on which I am not a coauthor can be found below._ 
 
-1. Radhamoni, H, M Spicer; M Duguid, L Comita EM Bruna, A Andrade, J Beck, J Burton, H Chuquillanqui, D Cicuzza, M Dovciak, F Gilliam, K Greig, C Hale, C Hulshof, N Izlar, S Johnson, J LaManna, D Matlaga, D Melly, A Menzmer, K Miller, G Moulatlet, J Myers, J Sah, M Vaz, A Wassel, S Wessel, J Yin, A Zuluaga, S Queenborough. \textit{In press}. Herbaceous plants in forest ecosystems: One hundred fundamental and applied questions. \textit{\textbf{Journal of Vegetation Science}}.  
 
-1. R J Fletcher, Jr, TAH Smith, M Jones, F Schellenberg, R Payne, N Kortessis, EM Bruna, and RD Holt. 2026. Landscape quality drives ecological change in habitat fragmentation experiments. \textit{\textbf{Nature Ecology \& Evolution}}.  
+1. Altomare de Paula, M., EM Bruna, KC Ferreira Neves, ER Borges, I Oliveras Menor, JA do Prado Júnior, HL Vasconcelos. \textit{in press} The phylogenetic diversity of plant communities in response to anthropogenic disturbances and non-native species in a Neotropical savanna. \textit{\textbf{Annals of Botany}} https://doi.org/10.1093/aob/mcag058 
+
+1. Radhamoni, H, M Spicer; M Duguid, L Comita EM Bruna, A Andrade, J Beck, J Burton, H Chuquillanqui, D Cicuzza, M Dovciak, F Gilliam, K Greig, C Hale, C Hulshof, N Izlar, S Johnson, J LaManna, D Matlaga, D Melly, A Menzmer, K Miller, G Moulatlet, J Myers, J Sah, M Vaz, A Wassel, S Wessel, J Yin, A Zuluaga, S Queenborough. 2026. Herbaceous plants in forest ecosystems: One hundred fundamental and applied questions. \textit{\textbf{Journal of Vegetation Science}}. 37(4): e70168 https://doi.org/10.1111/jvs.70168
+
+1. R J Fletcher, Jr, TAH Smith, M Jones, F Schellenberg, R Payne, N Kortessis, EM Bruna, and RD Holt. 2026. Landscape quality drives ecological change in habitat fragmentation experiments. \textit{\textbf{Nature Ecology \& Evolution}} 10:1265–1272 https://doi.org/10.1038/s41559-026-03095-1
 
 1. DS Mason, KM Robertson, PG Hahn, EM Bruna, JL  Willis, and MA Lashley. 2026. Fire promotes passive directed seed dispersal by birds. \textit{\textbf{Current Biology}} 36(1):28–37. https://doi.org/10.1016/j.cub.2025.11.014 **_Data:_** [Dryad](https://doi.org/10.5061/dryad.tqjq2bw77)
 
 1. Smith, TAH, RD Holt, EM Bruna, \& RJ Fletcher Jr. 2025. Isolating the role of the matrix at patch and landscape scales. \textit{\textbf{Journal of Animal Ecology}} 94:1800–1810. https://doi.org/10.1111/1365-2656.70089 **_Data:_** [Dryad](https://doi.org/10.5061/dryad.kprr4xhh6)
-
-1. Altomare de Paula, M., EM Bruna, KC Ferreira Neves, ER Borges, I Oliveras Menor, JA do Prado Júnior, HL Vasconcelos. \textit{In press.} The phylogenetic diversity of plant communities in response to anthropogenic disturbances and non-native species in a Neotropical savanna. \textit{\textbf{Annals of Botany}}.  
 
 1. JL Hyde, C Swanson, SA Bohlman, S Athayde, EM Bruna, and DR Valle 2025. A lack of open data standards for large infrastructure project hampers social-ecological research in the Brazilian Amazon. \textit{\textbf{PeerJ}} 13:e19926 https://doi.org/10.7717/peerj.19926
 
