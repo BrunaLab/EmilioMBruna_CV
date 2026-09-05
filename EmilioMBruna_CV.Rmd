@@ -399,19 +399,24 @@ UCSD Howard Hughes Summer Research Fellowship \hfill 1993
 <!-- \item  -->
 
 <!-- Tropical Fragmentation Paper Victor Arroyo-Rodriguez et al -->
-1. Manning, M. G. Roberts,P. Hahn, J. Kahler, E. M. Bruna, M. Acevedo.  Sequencing foundational computational instruction in the life sciences.\textit{In review}, \textit{\textbf{Ecology and Evolution}
 
-1. Ykeuti Meiga, AY,  ALJ Desbiez, RAP Dornas, A Giroux, EM Bruna, A Bertassoni, N Attias, V Hull, G Soresini, MH Alves, D Valle. Beyond deforestation: the impact of agricultural intensification on wildlife.  \textit{In review}, \textit{\textbf{Journal for Nature Conservation}}.
+
+1. Spicer, ME, HV Radhamoni, M Duguid, L Comita, EM Bruna...S. Queenborough. Standardized methods for incorporating herbaceous plant surveys into existing global tree plot networks. \textit{In review}, \textit{\textbf{Methods in Ecology and Evolution}}  
+
+1. Manning, M. G., Roberts,P. Hahn, J. Kahler, E. M. Bruna, M. Acevedo.  Sequencing foundational computational instruction in the life sciences.\textit{In review}, \textit{\textbf{Ecology and Evolution}}
+
+1. Ykeuti Meiga, AY,  ALJ Desbiez, RAP Dornas, A Giroux, EM Bruna, A Bertassoni, N Attias, V Hull, G Soresini, MH Alves, D Valle. Beyond deforestation: the impact of agricultural intensification on wildlife.  \textit{In review}, \textit{\textbf{Journal for Nature Conservation}}. 
 
 1. Scott, ER, M Uriartem EM Bruna. Context-dependent consequences of including delayed effects of climate in Integral Projection Models.  \textit{In revision}, \textit{\textbf{Journal of Ecology}}.
 
-1. Bruna, EM Declining contribution of the United States federal government to global research corpus. \textit{Preprint:} https://doi.org/10.31222/osf.io/4hfe9_v1
+<!-- 1. Bruna, EM Declining contribution of the United States federal government to global research corpus. \textit{Preprint:} https://doi.org/10.31222/osf.io/4hfe9_v1 -->
 
-1. Galmán, A.  \textit{et. al.} Beyond the mean: how plant growth-defense strategies influence intrapopulation variation in herbivory. \textit{In review}, \textit{\textbf{Ecology Letters}}.
+<!-- 1. Galmán, A.  \textit{et. al.} Beyond the mean: how plant growth-defense strategies influence intrapopulation variation in herbivory. \textit{In preparation}.  -->
+<!-- , \textit{\textbf{Ecology Letters}}. -->
 
 1. Mundim, FM., EVieira-Neto, GF Schneider, H Alborn, EM Bruna. Simultaneous and sequential herbivory dynamics: exploring plant defenses strategies amidst drought challenges. \textit{In review}, \textit{\textbf{Frontiers in Plant Science}}. 
 
-1. Resende Rodrigues, D, YR Bovolenta, EM Bruna, JA Pimenta, E Bianchini. Coexistence of understory tree species via architecture differentiation in the Atlantic Forest of southern Brazil. \textit{Preprint: https://doi.org/10.21203/rs.3.rs-7934892/v1} 
+<!-- 1. Resende Rodrigues, D, YR Bovolenta, EM Bruna, JA Pimenta, E Bianchini. Coexistence of understory tree species via architecture differentiation in the Atlantic Forest of southern Brazil. \textit{Preprint: https://doi.org/10.21203/rs.3.rs-7934892/v1}  -->
 
 <!-- \end{enumerate}   -->
 
