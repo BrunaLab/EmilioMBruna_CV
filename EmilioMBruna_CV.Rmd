@@ -403,8 +403,6 @@ UCSD Howard Hughes Summer Research Fellowship \hfill 1993
 
 1. Spicer, ME, HV Radhamoni, M Duguid, L Comita, EM Bruna...S. Queenborough. Standardized methods for incorporating herbaceous plant surveys into existing global tree plot networks. \textit{In review}, \textit{\textbf{Methods in Ecology and Evolution}}  
 
-1. Manning, M. G., Roberts,P. Hahn, J. Kahler, E. M. Bruna, M. Acevedo.  Sequencing foundational computational instruction in the life sciences.\textit{Accepted pending revisions}, \textit{\textbf{Ecology and Evolution}}
-
 1. Ykeuti Meiga, AY,  ALJ Desbiez, RAP Dornas, A Giroux, EM Bruna, A Bertassoni, N Attias, V Hull, G Soresini, MH Alves, D Valle. Beyond deforestation: the impact of agricultural intensification on wildlife.  \textit{In review}, \textit{\textbf{Journal for Nature Conservation}}. 
 
 1. Scott, ER, M Uriartem EM Bruna. Context-dependent consequences of including delayed effects of climate in Integral Projection Models.  \textit{In revision}, \textit{\textbf{Journal of Ecology}}.
@@ -445,8 +443,9 @@ UCSD Howard Hughes Summer Research Fellowship \hfill 1993
 
 **_Note regarding coauthorship on publications by lab members:_** _I am not a coauthor on papers by lab members, including publications that result from side projects or thesis chapters, as I consider mentorship regarding study development and design, analyses, and manuscript preparation fundamental to my role as their advisor. A list of the publications by lab members on which I am not a coauthor can be found below._ 
 
+1. Manning, M. M., G. Roberts, P. Hahn, J. Kahler, E. Bruna, and M. Acevedo. 2026. Sequencing Foundational Computational Instruction in the Life Sciences. \textit{\textbf{Ecology and Evolution}} 16(11): e74692. https://doi.org/10.1002/ece3.74692.
 
-1. Altomare de Paula, M., EM Bruna, KC Ferreira Neves, ER Borges, I Oliveras Menor, JA do Prado Júnior, HL Vasconcelos. \textit{in press} The phylogenetic diversity of plant communities in response to anthropogenic disturbances and non-native species in a Neotropical savanna. \textit{\textbf{Annals of Botany}} https://doi.org/10.1093/aob/mcag058 
+1. Altomare de Paula, M., EM Bruna, KC Ferreira Neves, ER Borges, I Oliveras Menor, JA do Prado Júnior, HL Vasconcelos. 2026. The phylogenetic diversity of plant communities in response to anthropogenic disturbances and non-native species in a Neotropical savanna. \textit{\textbf{Annals of Botany}} 138(6): 2723-2733 https://doi.org/10.1093/aob/mcag058 
 
 1. Radhamoni, H, M Spicer; M Duguid, L Comita EM Bruna, A Andrade, J Beck, J Burton, H Chuquillanqui, D Cicuzza, M Dovciak, F Gilliam, K Greig, C Hale, C Hulshof, N Izlar, S Johnson, J LaManna, D Matlaga, D Melly, A Menzmer, K Miller, G Moulatlet, J Myers, J Sah, M Vaz, A Wassel, S Wessel, J Yin, A Zuluaga, S Queenborough. 2026. Herbaceous plants in forest ecosystems: One hundred fundamental and applied questions. \textit{\textbf{Journal of Vegetation Science}}. 37(4): e70168 https://doi.org/10.1111/jvs.70168
 
